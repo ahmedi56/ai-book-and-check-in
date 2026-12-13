@@ -1,5 +1,5 @@
 .env
 .env.local
 .env.*.local
-.next/dev/cache/turbopack/v16.4.0-e273d5b2/00000427.sst
-node_modules/@next/swc-win32-x64-msvc/next-swc.win32-x64-msvc.node
+node_modules/
+.next/
